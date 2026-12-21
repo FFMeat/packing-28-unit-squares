@@ -21,7 +21,15 @@ We ran the default full check on a fresh extraction. It finished on 2026-12-21 U
 
 The two modules excluded from replay contain only imports and axiom reports. The five regression files are separate from the 116 modules. Of the 118 axiom reports, 75 precede the native computation, 27 accompany the computed propositions and 16 are final reports. The log contains the 27 printed declaration types and the final completion line. Timings alongside module names are the elapsed seconds **at the start** of that module.
 
-The [three timing lines](wall-time.txt) from the external time command followed the driver output. Its real-time field of 554.45 seconds conflicts with both the driver’s monotonic timer and the approximately 30,754 seconds between log creation and completion. We have retained the original timing lines. We use the driver’s 30,753.18 seconds as the elapsed time. The cause of the discrepancy is unresolved. No timer is an input to the proof. Concatenating the two files in that order recovers the original capture with SHA-256 `e3d93a7306935ff22f24b8c16441b267bf8ab8fb8cfe5df69bc1118632512baa`.
+### Elapsed time and CPU cost
+
+The [driver](../lean/check.py#L90) uses a monotonic clock. It measured **30,753.18 seconds** (8 h 32 min 33 s), including two pauses. The log file’s creation and last write were 30,754.68 seconds apart. The [external timer](wall-time.txt) recorded 25,707.40 user seconds and 863.86 system seconds, about **7.38 CPU-hours** in total.
+
+The external timer’s `real 554.45` matches the time to the first pause, which occurred about 554 seconds after launch, between [these two module starts](lean-full.txt#L28-L29). The next module started at 3,331.85 seconds. The [last line](lean-full.txt#L922) gives the full duration.
+
+We reproduced the discrepancy on the same Mac. In three short trials the timed child stopped after 0.16, 0.36 and 0.15 seconds. A helper resumed it after 0.28 seconds. The runs lasted 1.01, 1.21 and 1.44 seconds, while `/usr/bin/time -p` printed 0.17, 0.37 and 0.16. Two controls without a stop agreed within 0.01 seconds. This matches Apple’s published implementation. A child stop can deliver `SIGCHLD`. The [handler](https://github.com/apple-oss-distributions/shell_cmds/blob/298787009e5432c5e4c378a077f98267077e3495/time/time.c#L82-L86) ends the timing loop. The program then [reads the clock before waiting for termination and collecting CPU usage](https://github.com/apple-oss-distributions/shell_cmds/blob/298787009e5432c5e4c378a077f98267077e3495/time/time.c#L229-L257).
+
+No timing value is a proof input. Concatenating `lean-full.txt` and `wall-time.txt` in that order reproduces the original capture with SHA-256 `e3d93a7306935ff22f24b8c16441b267bf8ab8fb8cfe5df69bc1118632512baa`.
 
 ### Trust and coverage
 
