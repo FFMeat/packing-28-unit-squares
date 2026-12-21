@@ -1,0 +1,51 @@
+{
+  "dependency_digest": "fd61e6b2c191a878585ec8e5d65f766b2e6ba1fccd9c6c7831dfb36916166f2d",
+  "downstream_checked": true,
+  "expected_reports": 118,
+  "fingerprint": "213195728c47609401288af3e66b4d03a86078ccfbcb2b74fc5dc99f61a70c60",
+  "modules": 116,
+  "statement": "ad17fd1b168b6f7137812d85004b1420b8658a928218607ff327f13b864518d5",
+  "tests": [
+    "Boundary.lean",
+    "Canonical.lean",
+    "Cover.lean",
+    "Global.lean",
+    "Original.lean"
+  ],
+  "verified": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "Sq28.Discrete.passedBand00._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand01._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand02._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand03._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand04._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand05._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand06._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand07._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand08._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand09._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand10._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand11._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand12._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand13._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand14._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand15._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand16._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand17._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand18._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand19._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBand20._native.decide.ax_1_1",
+      "Sq28.Discrete.passedBridge._native.decide.ax_1_1",
+      "Sq28.Discrete.passedExtra._native.decide.ax_1_1",
+      "Sq28.Discrete.passedFine._native.decide.ax_1_1",
+      "Sq28.Discrete.passedFocus._native.decide.ax_1_1",
+      "Sq28.Discrete.passedMedium._native.decide.ax_1_1",
+      "Sq28.Discrete.passedMixed._native.decide.ax_1_1",
+      "propext"
+    ],
+    "log_sha256": "e118e46927d456712b93b24ef27657007cb5c97885130a7484ba4a08cb04e9c6",
+    "seconds": 30753.18
+  }
+}

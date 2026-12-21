@@ -1,0 +1,922 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mode full source SHA-256 213195728c47609401288af3e66b4d03a86078ccfbcb2b74fc5dc99f61a70c60
+Checking Sq28.Root 0.0
+Checking Sq28.Plane 2.98
+Checking Sq28.Parameters 5.48
+Checking Sq28.Linear 10.43
+Checking Sq28.Design 12.67
+Checking Sq28.Upper 14.68
+Checking Sq28.Separation 17.49
+Checking Sq28.Interface 20.64
+Checking Sq28.Axes 22.88
+Checking Sq28.Euclidean 25.43
+Checking Sq28.Motion 28.87
+Checking Sq28.Residual 32.0
+Checking Sq28.Directions 37.92
+Checking Sq28.Contacts 41.34
+Checking Sq28.ContactData 44.83
+Checking Sq28.Coeff 49.23
+Checking Sq28.Combination 53.71
+Checking Sq28.Dual 56.48
+Checking Sq28.DualData 59.01
+Checking Sq28.Minimum 150.56
+Checking Sq28.Rigidity 179.99
+Checking Sq28.Global.Direction 210.6
+Checking Sq28.Global.Sweep 226.32
+Checking Sq28.Global.Rack 244.82
+Checking Sq28.Global.Framing 247.97
+Checking Sq28.Global.Blocks 253.68
+Checking Sq28.Global.Return 3331.85
+Checking Sq28.Global.Assignment 3367.26
+Checking Sq28.Global.Blend 3379.04
+Checking Sq28.Integer 3381.13
+Checking Sq28.Discrete 3381.47
+Checking Sq28.DiscreteData 3382.79
+Checking Sq28.Global.Angles 3384.38
+Checking Sq28.Global.Spin 3393.94
+Checking Sq28.Global.Rays 3422.41
+Checking Sq28.Global.Support 3456.18
+Checking Sq28.Global.Width 3497.55
+Checking Sq28.DiscreteCases 3949.44
+Checking Sq28.Global.Census 3954.05
+Checking Sq28.Global.AllMasks 3957.95
+Checking Sq28.Global.Canonical 4132.5
+Checking Sq28.Global.Mirror 4138.29
+Checking Sq28.Global.Initial 4141.63
+Checking Sq28.Global.Owned 4143.84
+Checking Sq28.Global.Nearest 4145.83
+Checking Sq28.Global.Pairs 4147.59
+Checking Sq28.Global.Configuration 4149.38
+Checking Sq28.Global.Realize 4150.99
+Checking Sq28.Global.Capture 4152.6
+Checking Sq28.Global.Targets 4154.46
+Checking Sq28.Global.Rotation 4156.51
+Checking Sq28.Global.Reduction 4158.91
+Checking Sq28.Fixed 4160.74
+Checking Sq28.Arithmetic 4161.04
+Checking Sq28.Interpolate 4162.47
+Checking Sq28.Wide 4163.96
+Checking Sq28.Clip 4165.64
+Checking Sq28.Cyclic 4165.97
+Checking Sq28.Ratios 4167.69
+Checking Sq28.Enclosure 4169.46
+Checking Sq28.Rounding 4171.2
+Checking Sq28.ClipSound 4173.26
+Checking Sq28.Cap 4174.88
+Checking Sq28.Propagate 4175.18
+Checking Sq28.Search 4175.56
+Checking Sq28.Batch 4175.87
+Checking Sq28.Bounds 4177.34
+Checking Sq28.Prune 4178.99
+Checking Sq28.Lines 4180.64
+Checking Sq28.StaticSound 4182.22
+Checking Sq28.TileSound 4183.75
+Checking Sq28.Barrier 4185.18
+Checking Sq28.PropagateSound 4186.74
+Checking Sq28.SearchSound 4188.23
+Checking Sq28.Routes 4189.89
+Checking Sq28.BatchSound 4191.4
+Checking Sq28.Checklist 4193.07
+Checking Sq28.Certification 4194.5
+Checking Sq28.Original 4197.82
+Checking Sq28.Exact 4200.74
+Checking Sq28.Global.Owners 4202.56
+Checking Sq28.Global.Uniqueness 4204.26
+Checking Sq28.Stability 4206.2
+Checking Sq28.Tilt 4211.61
+Checking Sq28.Count 4215.05
+Checking Sq28.Proofs 4220.57
+'Sq28.Discrete.dominant_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.interpolate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.cloud_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.clip_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.redundant_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.cap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.initial_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.search_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.classify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.refine_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.bridge_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.batch_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.of_batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.CaseChecks.results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.Checks.results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.Checks.refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Discrete.bands_all' does not depend on any axioms
+'Sq28.root_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.root_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.side_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.side_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Design.all_walls' depends on axioms: [propext]
+'Sq28.Design.all_pairs' depends on axioms: [propext]
+'Sq28.packing_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.exists_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.axis_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.optimum_of_reductions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Close.pair_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Close.wall_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.checked_contacts' depends on axioms: [propext]
+'Sq28.Combination.checked_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.local_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.least_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.s28_of_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.label_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.global_of_results' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.reduce_to_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.least_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.s28_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Combination.signed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.trace_owners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.match_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.unique_at_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.shrink_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.matched_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.stability_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.tilt_nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.design_angle_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.tilt_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.ranges_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.exact_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Original.interior_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Original.model_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Original.packing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Original.admissible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Original.larger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Original.statement_of_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing Boundary.lean
+Testing Canonical.lean
+'Sq28.Global.all_quad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.to_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing Cover.lean
+'Sq28.Global.tangent_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.cover_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.label_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing Global.lean
+'Sq28.Global.Good.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.Placed.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.real_to_discrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.take_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sq28.Global.global_of_results' depends on axioms: [propext, Classical.choice, Quot.sound]
+Testing Original.lean
+Checking Sq28.ReplayBridge 4268.58
+'Sq28.Discrete.passedBridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1]
+Checking Sq28.ReplayBand00 4284.81
+'Sq28.Discrete.passedBand00' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1]
+Checking Sq28.ReplayBand01 5312.25
+'Sq28.Discrete.passedBand01' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1]
+Checking Sq28.ReplayBand02 6336.29
+'Sq28.Discrete.passedBand02' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1]
+Checking Sq28.ReplayBand03 7293.51
+'Sq28.Discrete.passedBand03' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1]
+Checking Sq28.ReplayBand04 8497.48
+'Sq28.Discrete.passedBand04' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1]
+Checking Sq28.ReplayBand05 9541.16
+'Sq28.Discrete.passedBand05' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1]
+Checking Sq28.ReplayBand06 10552.01
+'Sq28.Discrete.passedBand06' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1]
+Checking Sq28.ReplayBand07 11453.54
+'Sq28.Discrete.passedBand07' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1]
+Checking Sq28.ReplayBand08 12488.41
+'Sq28.Discrete.passedBand08' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1]
+Checking Sq28.ReplayBand09 13544.95
+'Sq28.Discrete.passedBand09' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1]
+Checking Sq28.ReplayBand10 14538.36
+'Sq28.Discrete.passedBand10' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1]
+Checking Sq28.ReplayBand11 15458.87
+'Sq28.Discrete.passedBand11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1]
+Checking Sq28.ReplayBand12 16091.09
+'Sq28.Discrete.passedBand12' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1]
+Checking Sq28.ReplayBand13 17160.14
+'Sq28.Discrete.passedBand13' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1]
+Checking Sq28.ReplayBand14 18046.3
+'Sq28.Discrete.passedBand14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1]
+Checking Sq28.ReplayBand15 19084.61
+'Sq28.Discrete.passedBand15' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1]
+Checking Sq28.ReplayBand16 19747.7
+'Sq28.Discrete.passedBand16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1]
+Checking Sq28.ReplayBand17 20158.32
+'Sq28.Discrete.passedBand17' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1]
+Checking Sq28.ReplayBand18 20822.48
+'Sq28.Discrete.passedBand18' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1]
+Checking Sq28.ReplayBand19 21503.14
+'Sq28.Discrete.passedBand19' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1]
+Checking Sq28.ReplayBand20 21991.11
+'Sq28.Discrete.passedBand20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1]
+Checking Sq28.ReplayFocus 22718.73
+'Sq28.Discrete.passedFocus' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1]
+Checking Sq28.ReplayMedium 24784.87
+'Sq28.Discrete.passedMedium' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1]
+Checking Sq28.ReplayFine 25289.24
+'Sq28.Discrete.passedFine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1]
+Checking Sq28.ReplayMixed 26680.12
+'Sq28.Discrete.passedMixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+Checking Sq28.ReplayExtra 27605.41
+'Sq28.Discrete.passedExtra' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1]
+Checking Sq28.Results 29844.19
+Checking Sq28.Solution 29845.9
+Checking Sq28 29850.86
+'Sq28.Discrete.case_checks' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Discrete.verified' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Discrete.all_results' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Discrete.bridge_result' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1]
+'Sq28.global_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.least_side' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.s28_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.s28_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.uniqueness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.stability' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Original.count_tilts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Original.optimal_tilts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Original.optimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Original.criterion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.Original.minimum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+'Sq28.squares_in_squares_28' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Sq28.Discrete.passedBand00._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand01._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand02._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand03._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand04._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand05._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand06._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand07._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand08._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand09._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand10._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand11._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand12._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand13._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand14._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand15._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand16._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand17._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand18._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand19._native.decide.ax_1_1,
+ Sq28.Discrete.passedBand20._native.decide.ax_1_1,
+ Sq28.Discrete.passedBridge._native.decide.ax_1_1,
+ Sq28.Discrete.passedExtra._native.decide.ax_1_1,
+ Sq28.Discrete.passedFine._native.decide.ax_1_1,
+ Sq28.Discrete.passedFocus._native.decide.ax_1_1,
+ Sq28.Discrete.passedMedium._native.decide.ax_1_1,
+ Sq28.Discrete.passedMixed._native.decide.ax_1_1]
+Auditing types of 27 native declarations.
+axiom Sq28.Discrete.passedBridge._native.decide.ax_1_1 : decide (bridgeTest = true) = true
+axiom Sq28.Discrete.passedBand00._native.decide.ax_1_1 : decide (runRoute Route.coarse band00.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand01._native.decide.ax_1_1 : decide (runRoute Route.coarse band01.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand02._native.decide.ax_1_1 : decide (runRoute Route.coarse band02.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand03._native.decide.ax_1_1 : decide (runRoute Route.coarse band03.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand04._native.decide.ax_1_1 : decide (runRoute Route.coarse band04.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand05._native.decide.ax_1_1 : decide (runRoute Route.coarse band05.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand06._native.decide.ax_1_1 : decide (runRoute Route.coarse band06.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand07._native.decide.ax_1_1 : decide (runRoute Route.coarse band07.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand08._native.decide.ax_1_1 : decide (runRoute Route.coarse band08.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand09._native.decide.ax_1_1 : decide (runRoute Route.coarse band09.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand10._native.decide.ax_1_1 : decide (runRoute Route.coarse band10.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand11._native.decide.ax_1_1 : decide (runRoute Route.coarse band11.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand12._native.decide.ax_1_1 : decide (runRoute Route.coarse band12.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand13._native.decide.ax_1_1 : decide (runRoute Route.coarse band13.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand14._native.decide.ax_1_1 : decide (runRoute Route.coarse band14.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand15._native.decide.ax_1_1 : decide (runRoute Route.coarse band15.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand16._native.decide.ax_1_1 : decide (runRoute Route.coarse band16.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand17._native.decide.ax_1_1 : decide (runRoute Route.coarse band17.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand18._native.decide.ax_1_1 : decide (runRoute Route.coarse band18.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand19._native.decide.ax_1_1 : decide (runRoute Route.coarse band19.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedBand20._native.decide.ax_1_1 : decide (runRoute Route.coarse band20.toArray.flatten = true) =
+  true
+axiom Sq28.Discrete.passedFocus._native.decide.ax_1_1 : decide (runRoute Route.focus canonicalMasks = true) = true
+axiom Sq28.Discrete.passedMedium._native.decide.ax_1_1 : decide (runRoute Route.medium canonicalMasks = true) = true
+axiom Sq28.Discrete.passedFine._native.decide.ax_1_1 : decide (runRoute Route.fine canonicalMasks = true) = true
+axiom Sq28.Discrete.passedMixed._native.decide.ax_1_1 : decide (runRoute Route.mixed canonicalMasks = true) = true
+axiom Sq28.Discrete.passedExtra._native.decide.ax_1_1 : decide (runRoute Route.extra canonicalMasks = true) = true
+replaying Sq28.Arithmetic
+replaying Sq28.Axes
+replaying Sq28.Barrier
+replaying Sq28.Batch
+replaying Sq28.BatchSound
+replaying Sq28.Bounds
+replaying Sq28.Cap
+replaying Sq28.Certification
+replaying Sq28.Checklist
+replaying Sq28.Clip
+replaying Sq28.ClipSound
+replaying Sq28.Coeff
+replaying Sq28.Combination
+replaying Sq28.ContactData
+replaying Sq28.Contacts
+replaying Sq28.Count
+replaying Sq28.Cyclic
+replaying Sq28.Design
+replaying Sq28.Directions
+replaying Sq28.Discrete
+replaying Sq28.DiscreteCases
+replaying Sq28.DiscreteData
+replaying Sq28.Dual
+replaying Sq28.DualData
+replaying Sq28.Enclosure
+replaying Sq28.Euclidean
+replaying Sq28.Exact
+replaying Sq28.Fixed
+replaying Sq28.Global.AllMasks
+replaying Sq28.Global.Angles
+replaying Sq28.Global.Assignment
+replaying Sq28.Global.Blend
+replaying Sq28.Global.Blocks
+replaying Sq28.Global.Canonical
+replaying Sq28.Global.Capture
+replaying Sq28.Global.Census
+replaying Sq28.Global.Configuration
+replaying Sq28.Global.Direction
+replaying Sq28.Global.Framing
+replaying Sq28.Global.Initial
+replaying Sq28.Global.Mirror
+replaying Sq28.Global.Nearest
+replaying Sq28.Global.Owned
+replaying Sq28.Global.Owners
+replaying Sq28.Global.Pairs
+replaying Sq28.Global.Rack
+replaying Sq28.Global.Rays
+replaying Sq28.Global.Realize
+replaying Sq28.Global.Reduction
+replaying Sq28.Global.Return
+replaying Sq28.Global.Rotation
+replaying Sq28.Global.Spin
+replaying Sq28.Global.Support
+replaying Sq28.Global.Sweep
+replaying Sq28.Global.Targets
+replaying Sq28.Global.Uniqueness
+replaying Sq28.Global.Width
+replaying Sq28.Integer
+replaying Sq28.Interface
+replaying Sq28.Interpolate
+replaying Sq28.Linear
+replaying Sq28.Lines
+replaying Sq28.Minimum
+replaying Sq28.Motion
+replaying Sq28.Original
+replaying Sq28.Parameters
+replaying Sq28.Plane
+replaying Sq28.Propagate
+replaying Sq28.PropagateSound
+replaying Sq28.Prune
+replaying Sq28.Ratios
+replaying Sq28.ReplayBand00
+replaying Sq28.ReplayBand01
+replaying Sq28.ReplayBand02
+replaying Sq28.ReplayBand03
+replaying Sq28.ReplayBand04
+replaying Sq28.ReplayBand05
+replaying Sq28.ReplayBand06
+replaying Sq28.ReplayBand07
+replaying Sq28.ReplayBand08
+replaying Sq28.ReplayBand09
+replaying Sq28.ReplayBand10
+replaying Sq28.ReplayBand11
+replaying Sq28.ReplayBand12
+replaying Sq28.ReplayBand13
+replaying Sq28.ReplayBand14
+replaying Sq28.ReplayBand15
+replaying Sq28.ReplayBand16
+replaying Sq28.ReplayBand17
+replaying Sq28.ReplayBand18
+replaying Sq28.ReplayBand19
+replaying Sq28.ReplayBand20
+replaying Sq28.ReplayBridge
+replaying Sq28.ReplayExtra
+replaying Sq28.ReplayFine
+replaying Sq28.ReplayFocus
+replaying Sq28.ReplayMedium
+replaying Sq28.ReplayMixed
+replaying Sq28.Residual
+replaying Sq28.Results
+replaying Sq28.Rigidity
+replaying Sq28.Root
+replaying Sq28.Rounding
+replaying Sq28.Routes
+replaying Sq28.Search
+replaying Sq28.SearchSound
+replaying Sq28.Separation
+replaying Sq28.Solution
+replaying Sq28.Stability
+replaying Sq28.StaticSound
+replaying Sq28.TileSound
+replaying Sq28.Tilt
+replaying Sq28.Upper
+replaying Sq28.Wide
+PASS. full rebuild of 116 modules. Replayed 114 modules. Native evaluations 27 elapsed 30753.18 seconds.

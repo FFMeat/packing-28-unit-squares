@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="668" viewBox="0 0 1140 668" role="img" aria-labelledby="title desc">
+<title id="title">Ellsworth’s packing of 28 unit squares and its mark assignment</title>
+<desc id="desc">Sixteen squares parallel to the frame and twelve inclined squares in four identical sectors. Out of 32 marks, each square selects a closest one in its own coordinate directions. Marks 7, 12, 19 and 24 are inside tiles but unassigned.</desc>
+<rect width="1140" height="668" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142f3f">
+<text x="35" y="54" text-anchor="start" font-size="21" font-weight="700" fill="#146f72">A</text>
+<text x="74" y="55" text-anchor="start" font-size="28" font-weight="700" fill="#142f3f">Ellsworth’s packing</text>
+<g stroke="#142f3f" stroke-width="1.55" stroke-linejoin="round">
+<polygon points="35,595 121.5319,595 121.5319,508.4681 35,508.4681" fill="#cce8e5"/>
+<polygon points="121.5319,595 208.0637,595 208.0637,508.4681 121.5319,508.4681" fill="#cce8e5"/>
+<polygon points="208.0637,595 294.5956,595 294.5956,508.4681 208.0637,508.4681" fill="#cce8e5"/>
+<polygon points="35,508.4681 121.5319,508.4681 121.5319,421.9363 35,421.9363" fill="#cce8e5"/>
+<polygon points="208.8249,399.8172 283.5426,356.1706 239.8961,281.4529 165.1784,325.0994" fill="#146f72"/>
+<polygon points="134.1071,443.4637 208.8249,399.8172 165.1784,325.0994 90.4606,368.7459" fill="#146f72"/>
+<polygon points="165.1784,325.0994 239.8961,281.4529 196.2496,206.7351 121.5319,250.3816" fill="#146f72"/>
+<polygon points="452.4681,595 539,595 539,508.4681 452.4681,508.4681" fill="#cce8e5"/>
+<polygon points="452.4681,508.4681 539,508.4681 539,421.9363 452.4681,421.9363" fill="#cce8e5"/>
+<polygon points="452.4681,421.9363 539,421.9363 539,335.4044 452.4681,335.4044" fill="#cce8e5"/>
+<polygon points="365.9363,595 452.4681,595 452.4681,508.4681 365.9363,508.4681" fill="#cce8e5"/>
+<polygon points="269.0994,464.8216 343.8172,421.1751 300.1706,346.4574 225.4529,390.1039" fill="#146f72"/>
+<polygon points="312.7459,539.5394 387.4637,495.8929 343.8172,421.1751 269.0994,464.8216" fill="#146f72"/>
+<polygon points="194.3816,508.4681 269.0994,464.8216 225.4529,390.1039 150.7351,433.7504" fill="#146f72"/>
+<polygon points="452.4681,177.5319 539,177.5319 539,91 452.4681,91" fill="#cce8e5"/>
+<polygon points="365.9363,177.5319 452.4681,177.5319 452.4681,91 365.9363,91" fill="#cce8e5"/>
+<polygon points="279.4044,177.5319 365.9363,177.5319 365.9363,91 279.4044,91" fill="#cce8e5"/>
+<polygon points="452.4681,264.0637 539,264.0637 539,177.5319 452.4681,177.5319" fill="#cce8e5"/>
+<polygon points="334.1039,404.5471 408.8216,360.9006 365.1751,286.1828 290.4574,329.8294" fill="#146f72"/>
+<polygon points="408.8216,360.9006 483.5394,317.2541 439.8929,242.5363 365.1751,286.1828" fill="#146f72"/>
+<polygon points="377.7504,479.2649 452.4681,435.6184 408.8216,360.9006 334.1039,404.5471" fill="#146f72"/>
+<polygon points="35,177.5319 121.5319,177.5319 121.5319,91 35,91" fill="#cce8e5"/>
+<polygon points="35,264.0637 121.5319,264.0637 121.5319,177.5319 35,177.5319" fill="#cce8e5"/>
+<polygon points="35,350.5956 121.5319,350.5956 121.5319,264.0637 35,264.0637" fill="#cce8e5"/>
+<polygon points="121.5319,177.5319 208.0637,177.5319 208.0637,91 121.5319,91" fill="#cce8e5"/>
+<polygon points="273.8294,339.5426 348.5471,295.8961 304.9006,221.1784 230.1828,264.8249" fill="#146f72"/>
+<polygon points="230.1828,264.8249 304.9006,221.1784 261.2541,146.4606 186.5363,190.1071" fill="#146f72"/>
+<polygon points="348.5471,295.8961 423.2649,252.2496 379.6184,177.5319 304.9006,221.1784" fill="#146f72"/>
+</g>
+<rect x="35" y="91" width="504" height="504" stroke="#142f3f" stroke-width="2.6" fill="none"/>
+<rect x="38" y="622" width="18" height="18" fill="#cce8e5" stroke="#142f3f" stroke-width="1.5"/>
+<rect x="267" y="622" width="18" height="18" transform="rotate(-30.2914 276 631)" fill="#146f72" stroke="#142f3f" stroke-width="1.5"/>
+<text x="68" y="638" text-anchor="start" font-size="21" font-weight="400" fill="#142f3f">16 axis-aligned</text>
+<text x="297" y="638" text-anchor="start" font-size="21" font-weight="400" fill="#142f3f">12 tilted by 30.2914°</text>
+<text x="601" y="54" text-anchor="start" font-size="21" font-weight="700" fill="#146f72">B</text>
+<text x="640" y="55" text-anchor="start" font-size="28" font-weight="700" fill="#142f3f">Nearest marks for each tile</text>
+<g stroke="#92a7b3" stroke-width="1.25" stroke-linejoin="round">
+<polygon points="601.0002,594.9998 687.532,594.9998 687.532,508.468 601.0002,508.468" fill="#edf2f4"/>
+<polygon points="687.532,594.9998 774.0638,594.9998 774.0638,508.468 687.532,508.468" fill="#edf2f4"/>
+<polygon points="774.0638,594.9998 860.5956,594.9998 860.5956,508.468 774.0638,508.468" fill="#edf2f4"/>
+<polygon points="601.0002,508.468 687.532,508.468 687.532,421.9362 601.0002,421.9362" fill="#edf2f4"/>
+<polygon points="774.8249,399.8171 849.5426,356.1706 805.8962,281.4529 731.1785,325.0994" fill="#edf2f4"/>
+<polygon points="700.1072,443.4636 774.8249,399.8171 731.1785,325.0994 656.4608,368.7459" fill="#edf2f4"/>
+<polygon points="731.1785,325.0994 805.8962,281.4529 762.2497,206.7352 687.532,250.3817" fill="#edf2f4"/>
+<polygon points="1018.468,594.9998 1104.9998,594.9998 1104.9998,508.468 1018.468,508.468" fill="#edf2f4"/>
+<polygon points="1018.468,508.468 1104.9998,508.468 1104.9998,421.9362 1018.468,421.9362" fill="#edf2f4"/>
+<polygon points="1018.468,421.9362 1104.9998,421.9362 1104.9998,335.4044 1018.468,335.4044" fill="#edf2f4"/>
+<polygon points="931.9362,594.9998 1018.468,594.9998 1018.468,508.468 931.9362,508.468" fill="#edf2f4"/>
+<polygon points="835.0994,464.8215 909.8171,421.1751 866.1706,346.4574 791.4529,390.1038" fill="#edf2f4"/>
+<polygon points="878.7459,539.5392 953.4636,495.8928 909.8171,421.1751 835.0994,464.8215" fill="#edf2f4"/>
+<polygon points="760.3817,508.468 835.0994,464.8215 791.4529,390.1038 716.7352,433.7503" fill="#edf2f4"/>
+<polygon points="1018.468,177.532 1104.9998,177.532 1104.9998,91.0002 1018.468,91.0002" fill="#edf2f4"/>
+<polygon points="931.9362,177.532 1018.468,177.532 1018.468,91.0002 931.9362,91.0002" fill="#edf2f4"/>
+<polygon points="845.4044,177.532 931.9362,177.532 931.9362,91.0002 845.4044,91.0002" fill="#edf2f4"/>
+<polygon points="1018.468,264.0638 1104.9998,264.0638 1104.9998,177.532 1018.468,177.532" fill="#edf2f4"/>
+<polygon points="900.1038,404.5471 974.8215,360.9006 931.1751,286.1829 856.4574,329.8294" fill="#edf2f4"/>
+<polygon points="974.8215,360.9006 1049.5392,317.2541 1005.8928,242.5364 931.1751,286.1829" fill="#edf2f4"/>
+<polygon points="943.7503,479.2648 1018.468,435.6183 974.8215,360.9006 900.1038,404.5471" fill="#edf2f4"/>
+<polygon points="601.0002,177.532 687.532,177.532 687.532,91.0002 601.0002,91.0002" fill="#edf2f4"/>
+<polygon points="601.0002,264.0638 687.532,264.0638 687.532,177.532 601.0002,177.532" fill="#edf2f4"/>
+<polygon points="601.0002,350.5956 687.532,350.5956 687.532,264.0638 601.0002,264.0638" fill="#edf2f4"/>
+<polygon points="687.532,177.532 774.0638,177.532 774.0638,91.0002 687.532,91.0002" fill="#edf2f4"/>
+<polygon points="839.8294,339.5426 914.5471,295.8962 870.9006,221.1785 796.1829,264.8249" fill="#edf2f4"/>
+<polygon points="796.1829,264.8249 870.9006,221.1785 827.2541,146.4608 752.5364,190.1072" fill="#edf2f4"/>
+<polygon points="914.5471,295.8962 989.2648,252.2497 945.6183,177.532 870.9006,221.1785" fill="#edf2f4"/>
+</g>
+<rect x="601" y="91" width="504" height="504" stroke="#142f3f" stroke-width="2.6" fill="none"/>
+<circle cx="687.3782" cy="514.2659" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="687.3782" y="519.4659" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">0</text>
+<circle cx="770.1891" cy="514.2659" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="770.1891" y="519.4659" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">1</text>
+<circle cx="853" cy="514.2659" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="853" y="519.4659" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">2</text>
+<circle cx="935.8109" cy="514.2659" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="935.8109" y="519.4659" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">3</text>
+<circle cx="1018.6218" cy="514.2659" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="1018.6218" y="519.4659" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">4</text>
+<circle cx="645.9727" cy="438.464" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="645.9727" y="443.664" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">5</text>
+<circle cx="728.7836" cy="438.464" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="728.7836" y="443.664" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">6</text>
+<circle cx="811.5945" cy="438.464" r="14.5" fill="white" stroke="#aa3d16" stroke-width="2.9"/>
+<text x="811.5945" y="443.664" text-anchor="middle" font-size="14.8" font-weight="700" fill="#aa3d16">7</text>
+<circle cx="894.4055" cy="438.464" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="894.4055" y="443.664" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">8</text>
+<circle cx="977.2164" cy="438.464" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="977.2164" y="443.664" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">9</text>
+<circle cx="1060.0273" cy="438.464" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="1060.0273" y="443.664" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">10</text>
+<circle cx="687.3782" cy="362.6622" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="687.3782" y="367.8622" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">11</text>
+<circle cx="770.1891" cy="362.6622" r="14.5" fill="white" stroke="#aa3d16" stroke-width="2.9"/>
+<text x="770.1891" y="367.8622" text-anchor="middle" font-size="14.8" font-weight="700" fill="#aa3d16">12</text>
+<circle cx="853" cy="362.6622" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="853" y="367.8622" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">13</text>
+<circle cx="935.8109" cy="362.6622" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="935.8109" y="367.8622" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">14</text>
+<circle cx="1018.6218" cy="362.6622" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="1018.6218" y="367.8622" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">15</text>
+<circle cx="687.3782" cy="323.3378" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="687.3782" y="328.5378" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">16</text>
+<circle cx="770.1891" cy="323.3378" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="770.1891" y="328.5378" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">17</text>
+<circle cx="853" cy="323.3378" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="853" y="328.5378" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">18</text>
+<circle cx="935.8109" cy="323.3378" r="14.5" fill="white" stroke="#aa3d16" stroke-width="2.9"/>
+<text x="935.8109" y="328.5378" text-anchor="middle" font-size="14.8" font-weight="700" fill="#aa3d16">19</text>
+<circle cx="1018.6218" cy="323.3378" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="1018.6218" y="328.5378" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">20</text>
+<circle cx="645.9727" cy="247.536" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="645.9727" y="252.736" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">21</text>
+<circle cx="728.7836" cy="247.536" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="728.7836" y="252.736" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">22</text>
+<circle cx="811.5945" cy="247.536" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="811.5945" y="252.736" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">23</text>
+<circle cx="894.4055" cy="247.536" r="14.5" fill="white" stroke="#aa3d16" stroke-width="2.9"/>
+<text x="894.4055" y="252.736" text-anchor="middle" font-size="14.8" font-weight="700" fill="#aa3d16">24</text>
+<circle cx="977.2164" cy="247.536" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="977.2164" y="252.736" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">25</text>
+<circle cx="1060.0273" cy="247.536" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="1060.0273" y="252.736" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">26</text>
+<circle cx="687.3782" cy="171.7341" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="687.3782" y="176.9341" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">27</text>
+<circle cx="770.1891" cy="171.7341" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="770.1891" y="176.9341" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">28</text>
+<circle cx="853" cy="171.7341" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="853" y="176.9341" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">29</text>
+<circle cx="935.8109" cy="171.7341" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="935.8109" y="176.9341" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">30</text>
+<circle cx="1018.6218" cy="171.7341" r="14.5" fill="#142f3f" stroke="white" stroke-width="1"/>
+<text x="1018.6218" y="176.9341" text-anchor="middle" font-size="14.8" font-weight="700" fill="white">31</text>
+<circle cx="613" cy="631" r="9" fill="#142f3f" stroke="none" stroke-width="0"/>
+<text x="634" y="638" text-anchor="start" font-size="21" font-weight="400" fill="#142f3f">28 selected</text>
+<circle cx="842" cy="631" r="9" fill="white" stroke="#aa3d16" stroke-width="2.8"/>
+<text x="863" y="638" text-anchor="start" font-size="21" font-weight="400" fill="#142f3f">4 unassigned</text>
+</g>
+</svg>

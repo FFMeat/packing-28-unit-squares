@@ -1,0 +1,13 @@
+{
+  "compare_parallel": true,
+  "generated_c": {
+    "Sq28.Cap.c": "958e8bb20ca743444efb50bb521dee9fca25fe57714920f261dadd645262af34",
+    "Sq28.Clip.c": "5fd2c7d63a930d23c9de2924eda1b72b0b975e34f5576d43bfbbcab1c2738a17",
+    "Sq28.Fixed.c": "a776e319574dac8854726674185d32af3772f21fe7ccb1dd1766ecdedd613ccf",
+    "Sq28.Integer.c": "5e2d193a3353f364194cb42783d38dbdeb903430b67f31b2658d26522ff4c66d",
+    "Sq28.Propagate.c": "9d8ddca55ec6a789e1da60c9065fe02d3a933bcfdfe569b91f1771d0d88dde48",
+    "Sq28.Search.c": "614a6eb48bcd5a5d7ad8c347ac7e56707378b2e0944ad4ab0b7125dc0bf4da2b"
+  },
+  "oleans": 116,
+  "type_examples": 27
+}
