@@ -68,4 +68,4 @@ Both programs agree on all 9,094 verdicts. They reach different node counts in 3
 - [Migael Strydom](https://github.com/migaelstrydom/s19-square-packing/blob/v1.1/PROOF.md) and [Joost de Winter](https://github.com/JoostdeWinter/square-packing/blob/main/s20_proof/Geometry.md) developed methods for bounding positions as a function of orientation and propagating separation constraints.
 - [The Squares Project](https://squaremath.org/) maintains the record and earlier verification work, including [the previous lower bound](https://github.com/jlevy/squares/issues/1325).
 
-Credit handle **FFMeat**. At FFMeat’s direction, OpenAI Codex developed the argument, wrote the Lean formalization and the verification programs, ran the checks in separate sessions, and prepared the manuscript and illustration. These checks share an AI system. External review remains separate.
+Credit handle **FFMeat**. OpenAI Codex developed the argument, wrote the Lean formalization and the verification programs, ran the checks in separate sessions, and prepared the manuscript and illustration. These checks share an AI system. External review remains separate.
