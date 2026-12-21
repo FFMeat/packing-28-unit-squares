@@ -13,14 +13,14 @@ Put $c=(1-t^2)/(1+t^2)$, $s=2t/(1+t^2)$ and $\alpha=2\arctan t$.
 **Claim.** The minimum is
 
 $$
-s(28)=L_*=\frac{3+4c+3s}{c+s},
+s(28)=L_{\star}=\frac{3+4c+3s}{c+s},
 \qquad
-5.8244446166740592969<L_*<5.8244446166740592971.
+5.8244446166740592969<L_{\star}<5.8244446166740592971.
 $$
 
 At the minimum the packing is unique up to symmetries of the container and permutation of the tiles. It is [David Ellsworth's 2025 packing](https://squaremath.org/cases/28.html). Sixteen tiles are parallel to the container, and the other twelve have the common inclination $\alpha$ up to reflection and quarter turns.
 
-There is also a quantitative conclusion. Center the board at the origin. At $L_* \le L\le B=5.82445$, a symmetry and a labeling bring all tiles within $10.14(L-L_*)$ of this reference. The error is the maximum of the absolute errors in the two center coordinates and in the angle in radians modulo $\pi/2$.
+There is also a quantitative conclusion. Center the board at the origin. At $L_{\star} \le L\le B=5.82445$, a symmetry and a labeling bring all tiles within $10.14(L-L_{\star})$ of this reference. The error is the maximum of the absolute errors in the two center coordinates and in the angle in radians modulo $\pi/2$.
 
 This is a computer-assisted argument. The finite statements to verify are explicit. The verifier performs integer or rational calculations, including all exclusions. The ordinary mathematical steps explaining why the calculations suffice are given below.
 
@@ -28,18 +28,18 @@ This is a computer-assisted argument. The finite statements to verify are explic
 2. Place 32 fixed marks so every possible tile on the board of side $B$ contains at least one mark **strictly** inside. Assign a closest mark to each tile. This gives 9,094 cases up to two reflections.
 3. Cover every translation and angle in each case by sets that can be pruned exactly. Each node either excludes its entire case, bounds all centers relative to the reference, or splits into two closed children. The finite verification excludes all cases but one and bounds the centers in the remaining case.
 4. Starting again with all orientations, pass from that center bound to a common position and angle bound $h\le 1/250$.
-5. Combine necessary inequalities from contact points with nonnegative rational multipliers. At side $L_*$ they give $h\le 0.928h$, forcing the exact reference. A smaller concentric container cannot contain it.
+5. Combine necessary inequalities from contact points with nonnegative rational multipliers. At side $L_{\star}$ they give $h\le 0.928h$, forcing the exact reference. A smaller concentric container cannot contain it.
 
 ## 1. Algebraic reference
 
 Set $u=(c,s)$, $v=(-s,c)$ and $q=(2c-s-1)/2$. With the board centered at the origin place the following seven squares.
 
-- Four are upright, with centers $(i+1/2-L_*/2,j+1/2-L_*/2)$ for $(i,j)=(0,0),(1,0),(2,0),(0,1)$.
+- Four are upright, with centers $(i+1/2-L_{\star}/2,j+1/2-L_{\star}/2)$ for $(i,j)=(0,0),(1,0),(2,0),(0,1)$.
 - Three have frame $u,v$ and centers $(i+1/2-q)u+(j+1/2-q)v$ for $(i,j)=(-1,0),(-2,0),(-1,1)$.
 
 Include all four quarter-turn images of this group. This fourfold symmetry is used only to describe the reference.
 
-One way to derive the parameters is to write $A=L_*/2-1$. In the drawing a tilted corner meets the upright group, while two corners of the upright group lie on supporting lines of the inclined squares. The suggested equations are
+One way to derive the parameters is to write $A=L_{\star}/2-1$. In the drawing a tilted corner meets the upright group, while two corners of the upright group lie on supporting lines of the inclined squares. The suggested equations are
 
 $$
  A=(1+q)c+(2-q)s,\qquad
@@ -47,7 +47,7 @@ $$
  As+(A-2)c=1-q .
 $$
 
-Adding the last two gives $L_*$, and substitution gives $q$ and then $P(t)=0$ in the first equation. We verify the resulting geometry directly. No contact assumption on an unknown optimizer enters the proof.
+Adding the last two gives $L_{\star}$, and substitution gives $q$ and then $P(t)=0$ in the first equation. We verify the resulting geometry directly. No contact assumption on an unknown optimizer enters the proof.
 
 For a unit square with frame $e,Je$, where $J(x,y)=(-y,x)$, the half-width in the direction of a vector $n$ is
 
@@ -68,14 +68,14 @@ The file [ellsworth.py](ellsworth.py) isolates $t$ by opposite signs and a stric
 With $C=1-t^2$, $S=2t$, $D=1+t^2$, the common position denominator is $2(C+S)D^2>0$. The verifier checks all $28\cdot4=112$ wall inequalities and all $\binom{28}{2}=378$ pairs by (1). There are 20 wall contacts and 52 touching pairs. It also checks the displayed side enclosure and the identity
 
 $$
- L_*^6-24L_*^5+212L_*^4-812L_*^3+1025L_*^2+882L_*-1615=0 .
+ L_{\star}^6-24L_{\star}^5+212L_{\star}^4-812L_{\star}^3+1025L_{\star}^2+882L_{\star}-1615=0 .
 $$
 
 This proves attainability. The left boundary of the reference board is touched by the very first tile.
 
 ## 2. From all placements to 9,094 cases
 
-Embed any smaller board concentrically in the board of side $B$. Place the marks in six rows, numbered from the bottom and from left to right within a row, starting at zero. For a row of length $m$, use abscissas $0.957\,(j-(m-1)/2)$ about the board center for $0\le j<m$.
+Embed any smaller board concentrically in the board of side $B$. Place the marks in six rows, numbered from the bottom and from left to right within a row, starting at zero. For a row of length $m$, use abscissas $0.957\cdot(j-(m-1)/2)$ about the board center for $0\le j<m$.
 
 | Height above bottom | Length | Labels |
 |---|---:|---|
@@ -95,7 +95,7 @@ The staggered rows follow the 27-square method of [wlo2](https://github.com/wlo2
 In the rational frame use $(C,D,E)=(N^2-k^2,2Nk,N^2+k^2)$, with cosine and sine $C/E,D/E$. The actual wall offset is $(\cos\theta+\sin\theta)/2$, whose derivative has absolute value at most $1/2$. Thus the absolute center coordinates in the board frame are at most
 
 $$
- B/2-\max\{1/2,(C+D)/(2E)-1/(2N)\}.
+ B/2-\max\lbrace 1/2,(C+D)/(2E)-1/(2N)\rbrace.
 $$
 
 [The cover check](rack.py) rounds this half-side outward and transforms the enlarged center domain into the rational frame. In that frame put a closed axis-aligned square of radius $0.4992$ around each mark. The check that their union contains the enlarged domain is a finite sweep. Take a bounding box of the domain. Cut it by all vertical sides of the mark squares. Across the interior of each slab, the active vertical intervals are fixed. Every gap gives an open rectangle. For each nonempty gap check for a weak separation along a signed axis of the enlarged domain. There are two axes and two signs each, giving the four comparisons in `gap`. Separation along any one of them suffices. Use integer coordinates scaled by $10^6 E$ throughout.
@@ -139,7 +139,7 @@ Indeed the half-angle of the cone is at most $(r-l)/Q$ and $\cos x\ge1-x^2/2$. T
 
 The center unit in the code is $1/U$ with $U=4{,}000{,}000$. The half-board measures $11{,}648{,}900$ and the marker radius $R=0.4995$ measures $1{,}998{,}000$ in these units. We write the inequalities in physical units before rounding.
 
-The distance from an owned mark in board coordinates is at most $\sqrt 2 R<0.71$ per coordinate. Intersect its radius-$0.71$ coordinate box with the permissible wall bounds. Across an angular interval the minimum of $(\cos\theta+\sin\theta)/2$ is at an endpoint by concavity. Rounding this minimum down gives an outer center box.
+The distance from an owned mark in board coordinates is at most $\sqrt 2 R<0.71$ per coordinate. Intersect the coordinate box of radius $0.71$ about this mark with the permissible wall bounds. Across an angular interval the minimum of $(\cos\theta+\sin\theta)/2$ is at an endpoint by concavity. Rounding this minimum down gives an outer center box.
 
 For each interval apply the following necessary conditions, expressed as intersections of **unions** of weak half-planes. Each union may be applied separately and repeatedly.
 
@@ -176,7 +176,7 @@ If $a\ne b$, the other tile's frame is fixed at its actual angle. Its support as
 For each live tile $j$ compute, for each signed ray $g$,
 
 $$
- F_j(g)=\min_{b:\,P_{jb}\ne\varnothing}
+ F_j(g)=\min_{b\colon P_{jb}\ne\varnothing}
  \left(\min_{y\in P_{jb}}g\cdot y+W(b,g)\right).
 $$
 
@@ -249,24 +249,24 @@ Thus the entire interval in half-angle tangent is within $1/500$ of $t$. The der
 
 The contact method follows [Gold14526's description of the linear test](https://github.com/jlevy/squares/issues/1260) and [application to 28 squares](https://github.com/jlevy/squares/issues/1314). The bounds, rows and rational dual certificate below can be checked independently of those computations.
 
-Work first with $L=L_*+\varepsilon$, where $0\le\varepsilon\le B-L_*<54/10^7$. Write $c_i$ for a reference center, $v_i$ for the translation of this center, and $\delta_i$ for the signed change of angle modulo a quarter turn. Use the representative with $|\delta_i|\le 1/250$, as furnished by check B. A reference material vector $u$ at tile $i$ moves to $c_i+v_i+R_{\delta_i}u$, where $R$ denotes rotation. This choice of frame works for every contact on the tile at once. Define
+Work first with $L=L_{\star}+\varepsilon$, where $0\le\varepsilon\le B-L_{\star}<54/10^7$. Write $c_i$ for a reference center, $v_i$ for the translation of this center, and $\delta_i$ for the signed change of angle modulo a quarter turn. Use the representative with $|\delta_i|\le 1/250$, as furnished by check B. A reference material vector $u$ at tile $i$ moves to $c_i+v_i+R_{\delta_i}u$, where $R$ denotes rotation. This choice of frame works for every contact on the tile at once. Define
 
 $$
  z=(v_{0x},v_{0y},\delta_0,\ldots,v_{27x},v_{27y},\delta_{27}),
- \qquad h=\|z\|_\infty\le 1/250 .
+ \qquad h=\lVert z\rVert_\infty\le 1/250 .
 $$
 
 ### 5.1. Which normals can separate a touching pair?
 
 For a pair $i,j$, take the eight signed edge normals, four from each reference square. In (1) use the difference $c_j-c_i$ and subtract the two supports from the left to form the gap. Use only pairs with one distinct tight unit normal $n$ and gaps at most $-1/10$ on every other direction. The tight normal may occur twice. For each retained pair use common points $p$ taken from the corners of either square and tested for membership in both closed squares.
 
-The centers of two touching squares are at distance at most $\sqrt2$ by their common point. For a normal rotating with its owner the change in the projected difference of centers is bounded by $\sqrt2 h+2\sqrt2 h$. Here $\|R_\delta-I\|\le|\delta|$ and each translation has length at most $\sqrt2h$. The owner's support stays at $1/2$. The other support as a function of relative angle is $(|\cos x|+|\sin x|)/2$. It is continuous and has absolute derivative at most $1/2$ in each quadrant. Its change is at most $h$ since the relative angle changes by at most $2h$. Consequently a gap initially at most $-1/10$ remains strictly negative, since
+The centers of two touching squares are at distance at most $\sqrt2$ by their common point. For a normal rotating with its owner the change in the projected difference of centers is bounded by $\sqrt2 h+2\sqrt2 h$. Here $\lVert R_\delta-I\rVert\le|\delta|$ and each translation has length at most $\sqrt2h$. The owner's support stays at $1/2$. The other support as a function of relative angle is $(|\cos x|+|\sin x|)/2$. It is continuous and has absolute derivative at most $1/2$ in each quadrant. Its change is at most $h$ since the relative angle changes by at most $2h$. Consequently a gap initially at most $-1/10$ remains strictly negative, since
 
 $$
  (3\sqrt2+1)h<1/10 .
 $$
 
-By (1) the pair must therefore separate on a unit normal $n'$ obtained by rotating a copy of $n$ with its owner. This works whichever copy separates. In particular $\|n'-n\|\le h$.
+By (1) the pair must therefore separate on a unit normal $n'$ obtained by rotating a copy of $n$ with its owner. This works whichever copy separates. In particular $\lVert n'-n\rVert\le h$.
 
 ### 5.2. Necessary linear rows with quadratic remainders
 
@@ -278,7 +278,7 @@ $$
 $$
 
 The first inequality holds for every choice of material points on the two squares by the separating support planes. In particular $n\cdot D_p\ge -3\sqrt2h^2$. Integrating the second derivative of $R_\delta$ twice and using its unit operator norm gives
-$\|R_\delta-I-\delta J\|\le\delta^2/2$. Thus the linear row
+$\lVert R_\delta-I-\delta J\rVert\le\delta^2/2$. Thus the linear row
 
 $$
  A_pz=n\cdot(v_j-v_i+\delta_jJu_j-\delta_iJu_i)
@@ -305,7 +305,7 @@ $$
 
 [stress.py](stress.py) generates 40 wall rows and 76 pair rows. It checks all gap, contact and membership hypotheses by the algebraic sign tests of Section 1. For each retained coefficient $A_{pk}$ it checks an integer $a_{pk}$ with $|A_{pk}-a_{pk}/10^{10}|<10^{-10}$. Other coefficients are exactly zero.
 
-For every signed coordinate row $e=\pm e_k$, [stress.json](proof/stress.json) gives a nonnegative row $y$ of multipliers in units of $10^{-7}$. Compute the $\ell^1$ norm of $ya/10^{10}-e$, and add $10^{-10}\sum_p y_p d_p$, where $d_p$ counts the retained coefficients of row $p$. Call this $r_e$. It bounds $\|yA-e\|_1$ from above. Therefore
+For every signed coordinate row $e=\pm e_k$, [stress.json](proof/stress.json) gives a nonnegative row $y$ of multipliers in units of $10^{-7}$. Compute the $\ell^1$ norm of $ya/10^{10}-e$, and add $10^{-10}\sum_p y_p d_p$, where $d_p$ counts the retained coefficients of row $p$. Call this $r_e$. It bounds $\lVert yA-e\rVert_1$ from above. Therefore
 
 $$
  ez\ge -r_e h-(yb)h^2-(yw)\varepsilon.
@@ -323,9 +323,9 @@ Given $h\le H_0\le 1/250$, substitute $h^2\le H_0 h$ and divide by $1-1/10000-23
 
 ## 6. Conclusion
 
-By Section 1 the reference is feasible. For a packing at $L_*$, embed it concentrically at side $B$ and assign marks as in Section 2. A symmetry from the group generated by the two reflections puts the assignment into the enumerated list. Checks A and B force the assignment and the uniform small-error bound. Section 5 gives $h=0$ at the original side. Thus every minimizer is the displayed packing up to the stated symmetries and relabelings. For $L<L_*$ the same packing would also fit the concentric board of side $L_*$, but the reference touches a wall of that board. No strictly smaller concentric board contains it. This proves the lower bound without having to resolve a numerical gap arbitrarily close to the endpoint.
+By Section 1 the reference is feasible. For a packing at $L_{\star}$, embed it concentrically at side $B$ and assign marks as in Section 2. A symmetry from the group generated by the two reflections puts the assignment into the enumerated list. Checks A and B force the assignment and the uniform small-error bound. Section 5 gives $h=0$ at the original side. Thus every minimizer is the displayed packing up to the stated symmetries and relabelings. For $L<L_{\star}$ the same packing would also fit the concentric board of side $L_{\star}$, but the reference touches a wall of that board. No strictly smaller concentric board contains it. This proves the lower bound without having to resolve a numerical gap arbitrarily close to the endpoint.
 
-The same reasoning proves the quantitative statement throughout $[L_*,B]$. In particular every feasible packing with $L\le5.82445$ has twelve inclinations within $55/10^6$ radian of $\alpha$ and sixteen within $55/10^6$ radian of zero, where inclination is the distance to the nearest multiple of a quarter turn.
+The same reasoning proves the quantitative statement throughout $[L_{\star},B]$. In particular every feasible packing with $L\le5.82445$ has twelve inclinations within $55/10^6$ radian of $\alpha$ and sixteen within $55/10^6$ radian of zero, where inclination is the distance to the nearest multiple of a quarter turn.
 
 ## 7. Reproducing the finite part
 
