@@ -1,5 +1,5 @@
 {
-  "compare_parallel": true,
+  "compare_parallel": false,
   "generated_c": {
     "Sq28.Cap.c": "958e8bb20ca743444efb50bb521dee9fca25fe57714920f261dadd645262af34",
     "Sq28.Clip.c": "5fd2c7d63a930d23c9de2924eda1b72b0b975e34f5576d43bfbbcab1c2738a17",

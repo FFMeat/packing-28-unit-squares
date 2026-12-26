@@ -107,7 +107,7 @@ def check(mathlib, output, mode):
             flags.append('--load-dynlib='+str(shared))
         olean=output/source.relative_to(ROOT).with_suffix('.olean')
         olean.parent.mkdir(parents=True,exist_ok=True)
-        log=run('lean','+'+TOOL,'-j1','-M2200' if module in finite.NATIVE else '-M3800','-DwarningAsError=true',*flags,'-R','.',
+        log=run('lean','+'+TOOL,'-j1','-DwarningAsError=true',*flags,'-R','.',
                 '-o',str(olean),str(source.relative_to(ROOT)),show=True)
         if module in finite.NATIVE:
             finite.audit(module, log)
@@ -125,7 +125,7 @@ def check(mathlib, output, mode):
                 ('unexpected module set',files.keys()-built))
         for test in tests:
             print('Testing',test.name,flush=True)
-            log=run('lean','+'+TOOL,'-j1','-M3800','-DwarningAsError=true',
+            log=run('lean','+'+TOOL,'-j1','-DwarningAsError=true',
                     '-R','.',str(test.relative_to(ROOT)),show=True)
             require(all(ds<=finite.BASE for _,ds in finite.deps(log)),test.name)
         if mode=='full':

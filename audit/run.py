@@ -93,11 +93,14 @@ def run(opt):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--jobs',type=int,default=1,choices=range(1,5))
+    parser.add_argument('--jobs',type=int,default=1)
     parser.add_argument('--work',type=Path,required=True,help='new output directory')
     parser.add_argument('--quick',action='store_true')
     parser.add_argument('--plain',action='store_true',help='disable compression of separating directions')
     parser.add_argument('--sanitize',action='store_true')
     start=time.monotonic()
-    run(parser.parse_args())
+    options = parser.parse_args()
+    if options.jobs < 1:
+        parser.error('--jobs must be at least 1')
+    run(options)
     print('Elapsed',round(time.monotonic()-start,1),'s')

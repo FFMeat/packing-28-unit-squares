@@ -134,12 +134,16 @@ def run(options,output):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--jobs',type=int,default=1,choices=range(1,5))
+    parser.add_argument('--jobs',type=int,default=1)
     parser.add_argument('--sanitize',action='store_true')
     parser.add_argument('--quick',action='store_true',help='smoke test only')
     parser.add_argument('--ledger',type=Path,help='create a new text file with sorted results')
     parser.add_argument('--work',type=Path,help='keep the engine and partial outputs in a new directory')
     options=parser.parse_args()
+    if options.jobs < 1:
+        parser.error('--jobs must be at least 1')
+    if options.ledger and (options.ledger.exists() or not options.ledger.absolute().parent.is_dir()):
+        parser.error('--ledger must be a new file in an existing directory')
     start=time.monotonic()
     if options.work:
         options.work.mkdir(parents=True,exist_ok=False)

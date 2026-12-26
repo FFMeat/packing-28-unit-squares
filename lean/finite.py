@@ -90,7 +90,7 @@ def inspect_types(run,tool,out):
     source=out/'Inspect.lean'
     with source.open('x') as f:
         f.write('\n'.join(lines)+'\n')
-    run('lean','+'+tool,'-j1','-M2200','-DwarningAsError=true','-R',str(out),str(source),show=True)
+    run('lean','+'+tool,'-j1','-DwarningAsError=true','-R',str(out),str(source),show=True)
 
 def compile_shared(run,tool,out):
     """Use the regular Lean C backend, using only C just emitted in this build."""

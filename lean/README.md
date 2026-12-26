@@ -29,7 +29,7 @@ From the directory containing this file, set `MATHLIB` to the absolute path of t
 python3 -IB check.py --mathlib "$MATHLIB" --out ../checked-28
 ```
 
-The output directory must be new. Omit `--out` to use an automatically removed temporary directory. The script builds one module at a time with a single Lean worker. Allow several hours for the full run. Verify the final `PASS. full` line and a successful exit code. A full run rebuilds the [core proof reports](Sq28/Proofs.lean), runs positive and negative controls, evaluates all 27 finite statements, compiles the final proofs, checks the [final axiom reports](Sq28.lean) and replays modules individually with Leanchecker.
+The output directory must be new. Omit `--out` to use an automatically removed temporary directory. The script builds one module at a time with a single Lean worker. Allow 9 to 13 hours for the full run and 5 GB of memory for Lean. The script sets no memory limit. Verify the final `PASS. full` line and a successful exit code. A full run rebuilds the [core proof reports](Sq28/Proofs.lean), runs positive and negative controls, evaluates all 27 finite statements, compiles the final proofs, checks the [final axiom reports](Sq28.lean) and replays modules individually with Leanchecker.
 
 For diagnosis, `--kernel` rebuilds the general proofs, exact upper bound, cover, symmetry reduction, local rigidity, soundness of the finite procedure, and conditional implications. It skips the 27 large evaluations and final assembly. `--finite` recomputes the large decisions and their dependencies alone. A pass in either restricted mode by itself does not establish the final theorem. The default mode runs the full sequence in one empty directory.
 
@@ -57,7 +57,7 @@ For the separating-axis theorem, [Separation](Sq28/Separation.lean) obtains a se
 
 The global reduction preserves the side $L$ while matching the input to a reference. For each matched tile choose the equivalent axis with nonnegative relative cosine and small relative sine. Set $h$ equal to the maximum of the absolute center-coordinate errors and relative sines over all 28 tiles. The match gives $h\le 1/250$.
 
-[Motion](Sq28/Motion.lean) follows the image of a fixed material point. [Residual](Sq28/Residual.lean) proves a bound of $5h^2$ for the total error in a pair row and $9h^2/25$ for a wall row. [Contacts](Sq28/Contacts.lean) checks why a different separating direction cannot avoid such a row. Every point used in a row is certified by a geometric test. [ContactData](Sq28/ContactData.lean) checks 116 rows.
+[Motion](Sq28/Motion.lean) follows the image of a fixed material point. [Residual](Sq28/Residual.lean) proves a bound of $5h^2$ for the total error in a pair row and $9h^2/25$ for a wall row. [Contacts](Sq28/Contacts.lean) checks why a different separating direction cannot avoid such a row. Every point used in a row is certified by a geometric test. [ContactData](Sq28/ContactData.lean) checks 116 rows. [candidates.py](candidates.py) writes this file and DualData from the contact rows in `stress.py` and the multipliers in `proof/stress.json`. The proof does not depend on it.
 
 [Coeff](Sq28/Coeff.lean) and [Combination](Sq28/Combination.lean) represent their linear combinations by exact integer forms. [Dual](Sq28/Dual.lean) gives three tests on each nonnegative combination. [DualData](Sq28/DualData.lean) checks both signs of the 84 motion coordinates using 8,319 integer multipliers with denominator $10^7$. For $L=L_*+\varepsilon$ and $\varepsilon\ge0$, the resulting maximum satisfies
 

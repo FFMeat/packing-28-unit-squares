@@ -195,13 +195,15 @@ if __name__=="__main__":
     a=p.parse_args()
     need(a.build or not a.parallel, "missing build")
     out=inspect(a.tree)
-    need(out["fingerprint"]=="213195728c47609401288af3e66b4d03a86078ccfbcb2b74fc5dc99f61a70c60","expected packaged sources")
+    need(out["fingerprint"]=="fa9969cb90ebc3084d0912e131b796ed1289e140d371b774652166261da4530f","expected packaged sources")
     if a.log:
         out["verified"]=verify(out,a.log)
     if a.build:
         out["artifacts"]=verify_build(out,a.build,a.parallel)
     if a.downstream:
-        verify_deps(a.downstream.read_text(),["Independent28.endpoint"])
+        report=a.downstream.read_text()
+        need(not re.search(r"(^|: )(error|warning)\b|Traceback",report,re.M),"downstream diagnostics")
+        verify_deps(report,["Independent28.endpoint"])
         out["downstream_checked"]=True
     for k in ("modules","expected_reports"):
         out[k]=len(out[k])

@@ -4,15 +4,17 @@
 
 [Full build log](lean-full.txt) · [Axioms of the main theorem](theorem-axioms.txt) · [Source and log audit](verification.json) · [Output audit](artifacts.json)
 
-We ran the default full check on a fresh extraction. It finished on 2026-12-21 UTC with exit status zero. The driver reported 30,753.18 elapsed seconds, including pauses for other workloads. The proof sources in this tree are byte-for-byte the files used in that build. The command in [the main guide](../README.md#run-the-formal-verification) uses the same mode. The paths for the Mathlib checkout and build output may be chosen locally.
+We ran the default full check of this version from a fresh copy on Linux. It finished on 2026-12-26 UTC with exit status zero after 44,869.34 seconds (12 h 27 min 49 s) with one Lean worker. The command in [the main guide](../README.md#run-the-formal-verification) uses the same mode. The paths for the Mathlib checkout and build output may be chosen locally.
+
+This is the second full build. The first one ran on Apple Silicon and finished on 2026-12-21. Its log is in [version 1.0](https://github.com/FFMeat/packing-28-unit-squares/tree/v1.0/results), and its timing is explained in [a later commit](https://github.com/FFMeat/packing-28-unit-squares/blob/c3952fcc407c0e0e6264f6d68cc0f77548622fc9/results/README.md#elapsed-time-and-cpu-cost). The Lean files of the proof are the same in both versions. The scripts have changed: version 1.0 stopped Lean at 3,800 MB of memory. On Linux the module `Global.AllMasks` needs up to 4.9 GB, so the check could fail there. Version 1.1 sets no memory limit.
 
 | Item | Recorded value |
 |---|---|
 | Lean 4.36.0 | `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9` |
 | Mathlib with eight locked dependencies | `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` |
-| Host and driver | Apple Silicon, Python 3.12.16 |
-| SHA-256 of the driver's 124 source inputs | `213195728c47609401288af3e66b4d03a86078ccfbcb2b74fc5dc99f61a70c60` |
-| SHA-256 of the complete driver log | `e118e46927d456712b93b24ef27657007cb5c97885130a7484ba4a08cb04e9c6` |
+| Host and driver | Linux x86-64 (Ubuntu 24.04 under WSL 2, Intel Core Ultra 9 285K), Python 3.12.3 |
+| SHA-256 of the driver's 124 source inputs | `fa9969cb90ebc3084d0912e131b796ed1289e140d371b774652166261da4530f` |
+| SHA-256 of the complete driver log | `54904f95527595fbe9d32fca84feb1cc74e52e91daab4df3dec88907cdd7d878` |
 | Compiled proof modules | 116 |
 | Modules replayed with Leanchecker | 114 |
 | Extra regression files | 5 |
@@ -21,21 +23,11 @@ We ran the default full check on a fresh extraction. It finished on 2026-12-21 U
 
 The two modules excluded from replay contain only imports and axiom reports. The five regression files are separate from the 116 modules. Of the 118 axiom reports, 75 precede the native computation, 27 accompany the computed propositions and 16 are final reports. The log contains the 27 printed declaration types and the final completion line. Timings alongside module names are the elapsed seconds **at the start** of that module.
 
-### Elapsed time and CPU cost
-
-The [driver](../lean/check.py#L90) uses a monotonic clock. It measured **30,753.18 seconds** (8 h 32 min 33 s), including two pauses. The log file’s creation and last write were 30,754.68 seconds apart. The [external timer](wall-time.txt) recorded 25,707.40 user seconds and 863.86 system seconds, about **7.38 CPU-hours** in total.
-
-The external timer’s `real 554.45` matches the time to the first pause, which occurred about 554 seconds after launch, between [these two module starts](lean-full.txt#L28-L29). The next module started at 3,331.85 seconds. The [last line](lean-full.txt#L922) gives the full duration.
-
-We reproduced the discrepancy on the same Mac. In three short trials the timed child stopped after 0.16, 0.36 and 0.15 seconds. A helper resumed it after 0.28 seconds. The runs lasted 1.01, 1.21 and 1.44 seconds, while `/usr/bin/time -p` printed 0.17, 0.37 and 0.16. Two controls without a stop agreed within 0.01 seconds. This matches Apple’s published implementation. A child stop can deliver `SIGCHLD`. The [handler](https://github.com/apple-oss-distributions/shell_cmds/blob/298787009e5432c5e4c378a077f98267077e3495/time/time.c#L82-L86) ends the timing loop. The program then [reads the clock before waiting for termination and collecting CPU usage](https://github.com/apple-oss-distributions/shell_cmds/blob/298787009e5432c5e4c378a077f98267077e3495/time/time.c#L229-L257).
-
-No timing value is a proof input. Concatenating `lean-full.txt` and `wall-time.txt` in that order reproduces the original capture with SHA-256 `e3d93a7306935ff22f24b8c16441b267bf8ab8fb8cfe5df69bc1118632512baa`.
-
 ### Trust and coverage
 
 [The theorem](../lean/Sq28/Solution.lean) expands the literal packing problem and states a necessary and sufficient condition for every real side length. Its proof has no unproved geometric or finite hypotheses. The final axiom report lists the three usual Lean axioms and 27 assertions generated by `decide +native`. The 26 first-pass batches cover 9,094 label classes, with no missing or duplicated class. The other batch verifies the angular refinement for the sole surviving class. The [finite reduction](../lean/FINITE.md) explains the integer computation and its soundness.
 
-The trusted base therefore includes the compiler, native execution and C toolchain. The kernel checks the reduction to these propositions. Leanchecker replays proof terms relative to the native assertions. Rerun the full check to repeat the calculations. The six generated C source files matched in three local builds. This tests consistency on the same machine and toolchain. It cannot rule out a shared compiler error.
+The trusted base therefore includes the compiler, native execution and C toolchain. The kernel checks the reduction to these propositions. Leanchecker replays proof terms relative to the native assertions. Rerun the full check to repeat the calculations. The six generated C source files of this build equal those of the first build on another processor and system. Both builds used the same Lean version, so this cannot rule out a shared compiler error.
 
 ### Inspect the source and execution record
 
@@ -49,7 +41,7 @@ python3 -IB audit/audit_release.py . --log results/lean-full.txt --downstream re
 cmp ../review-28.json results/verification.json
 ```
 
-To inspect your own fresh build, use its log in place of `results/lean-full.txt` and add `--build ../checked-28`. It will check the set of compiled module outputs, the generated type probes and the six generated C source files. Times, log fingerprints and generated code may vary.
+To inspect your own fresh build, use its log in place of `results/lean-full.txt` and add `--build ../checked-28`. It will check that the set of compiled module outputs is complete, and read the generated type probes and the six generated C source files. It does not check the contents of the compiled modules. Times, log fingerprints and generated code may vary.
 
 ### Independent statement check
 
@@ -67,7 +59,7 @@ mkdir ../consumer-28
 cp audit/PlainStatement.lean ../consumer-28/
 cd ../consumer-28
 export LEAN_PATH="$PWD:$PWD/../checked-28:$lib"
-lean +$tool -j1 -M3200 -DwarningAsError=true -R . -o PlainStatement.olean PlainStatement.lean
+lean +$tool -j1 -DwarningAsError=true -R . -o PlainStatement.olean PlainStatement.lean
 leanchecker +$tool -v PlainStatement
 ```
 
@@ -82,6 +74,8 @@ Two C++17 programs with Python drivers classified the same 9,094 assignments. Bo
 | [Second implementation](../audit/run.py) | 2 | 1,835.1 | 130,446 | 92,460 |
 
 Timings are observations on Apple Silicon with Apple Clang 21.0.0 and Python 3.12. For the single-worker run add `--sanitize` and change `--jobs 2` to `--jobs 1` in the [primary command](../README.md#run-the-geometric-cross-checks). Its complete ledger matched the primary run byte for byte. The sanitizer checks the executed paths.
+
+On 2026-12-26 both programs also ran completely on the Linux computer named above, with GCC 13.3.0. With one worker the primary took 3,336.4 seconds and the second implementation 3,784.3 seconds. With 10 workers each, at the same time, they took 438.1 and 662.7 seconds. All ledgers are byte for byte the ones below. `--jobs` has no upper limit any more.
 
 - [Primary ledger](ledger.txt) contains the zero-based ID, verdict, node count, maximum depth, captured leaves, propagation sweeps, clipping calls, cuts and empty polygons. Its SHA-256 is `7fd43569078a07f152be907a41f3d05c9f73e2383b14fb9a302f828b5bfad5de`. The forest contains 64,020 leaves, 64,019 excluded and one captured. The maximum depth is 22. The separate refinement used 205 angle intervals and 18 sweeps.
 - [Second ledger](second-ledger.txt) contains the ID, verdict, node count, final grid, node limit and sweep limit. Its SHA-256 is `8ae871b9339ed02692dc3a4983c0fbd7fb0f5ec6a03242c6056438a910ebd901`. It records each final decision once. After successive attempts 155, 39, 17, 11 and 0 cases remained open. The reference case used 93 nodes. With a limit of 92 the program correctly reported it unresolved.

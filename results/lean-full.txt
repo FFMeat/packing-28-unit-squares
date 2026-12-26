@@ -1,91 +1,91 @@
-Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
-Mode full source SHA-256 213195728c47609401288af3e66b4d03a86078ccfbcb2b74fc5dc99f61a70c60
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mode full source SHA-256 fa9969cb90ebc3084d0912e131b796ed1289e140d371b774652166261da4530f
 Checking Sq28.Root 0.0
-Checking Sq28.Plane 2.98
-Checking Sq28.Parameters 5.48
-Checking Sq28.Linear 10.43
-Checking Sq28.Design 12.67
-Checking Sq28.Upper 14.68
-Checking Sq28.Separation 17.49
-Checking Sq28.Interface 20.64
-Checking Sq28.Axes 22.88
-Checking Sq28.Euclidean 25.43
-Checking Sq28.Motion 28.87
-Checking Sq28.Residual 32.0
-Checking Sq28.Directions 37.92
-Checking Sq28.Contacts 41.34
-Checking Sq28.ContactData 44.83
-Checking Sq28.Coeff 49.23
-Checking Sq28.Combination 53.71
-Checking Sq28.Dual 56.48
-Checking Sq28.DualData 59.01
-Checking Sq28.Minimum 150.56
-Checking Sq28.Rigidity 179.99
-Checking Sq28.Global.Direction 210.6
-Checking Sq28.Global.Sweep 226.32
-Checking Sq28.Global.Rack 244.82
-Checking Sq28.Global.Framing 247.97
-Checking Sq28.Global.Blocks 253.68
-Checking Sq28.Global.Return 3331.85
-Checking Sq28.Global.Assignment 3367.26
-Checking Sq28.Global.Blend 3379.04
-Checking Sq28.Integer 3381.13
-Checking Sq28.Discrete 3381.47
-Checking Sq28.DiscreteData 3382.79
-Checking Sq28.Global.Angles 3384.38
-Checking Sq28.Global.Spin 3393.94
-Checking Sq28.Global.Rays 3422.41
-Checking Sq28.Global.Support 3456.18
-Checking Sq28.Global.Width 3497.55
-Checking Sq28.DiscreteCases 3949.44
-Checking Sq28.Global.Census 3954.05
-Checking Sq28.Global.AllMasks 3957.95
-Checking Sq28.Global.Canonical 4132.5
-Checking Sq28.Global.Mirror 4138.29
-Checking Sq28.Global.Initial 4141.63
-Checking Sq28.Global.Owned 4143.84
-Checking Sq28.Global.Nearest 4145.83
-Checking Sq28.Global.Pairs 4147.59
-Checking Sq28.Global.Configuration 4149.38
-Checking Sq28.Global.Realize 4150.99
-Checking Sq28.Global.Capture 4152.6
-Checking Sq28.Global.Targets 4154.46
-Checking Sq28.Global.Rotation 4156.51
-Checking Sq28.Global.Reduction 4158.91
-Checking Sq28.Fixed 4160.74
-Checking Sq28.Arithmetic 4161.04
-Checking Sq28.Interpolate 4162.47
-Checking Sq28.Wide 4163.96
-Checking Sq28.Clip 4165.64
-Checking Sq28.Cyclic 4165.97
-Checking Sq28.Ratios 4167.69
-Checking Sq28.Enclosure 4169.46
-Checking Sq28.Rounding 4171.2
-Checking Sq28.ClipSound 4173.26
-Checking Sq28.Cap 4174.88
-Checking Sq28.Propagate 4175.18
-Checking Sq28.Search 4175.56
-Checking Sq28.Batch 4175.87
-Checking Sq28.Bounds 4177.34
-Checking Sq28.Prune 4178.99
-Checking Sq28.Lines 4180.64
-Checking Sq28.StaticSound 4182.22
-Checking Sq28.TileSound 4183.75
-Checking Sq28.Barrier 4185.18
-Checking Sq28.PropagateSound 4186.74
-Checking Sq28.SearchSound 4188.23
-Checking Sq28.Routes 4189.89
-Checking Sq28.BatchSound 4191.4
-Checking Sq28.Checklist 4193.07
-Checking Sq28.Certification 4194.5
-Checking Sq28.Original 4197.82
-Checking Sq28.Exact 4200.74
-Checking Sq28.Global.Owners 4202.56
-Checking Sq28.Global.Uniqueness 4204.26
-Checking Sq28.Stability 4206.2
-Checking Sq28.Tilt 4211.61
-Checking Sq28.Count 4215.05
-Checking Sq28.Proofs 4220.57
+Checking Sq28.Plane 5.76
+Checking Sq28.Parameters 8.79
+Checking Sq28.Linear 17.04
+Checking Sq28.Design 19.76
+Checking Sq28.Upper 22.35
+Checking Sq28.Separation 26.61
+Checking Sq28.Interface 30.18
+Checking Sq28.Axes 32.32
+Checking Sq28.Euclidean 35.26
+Checking Sq28.Motion 38.1
+Checking Sq28.Residual 41.4
+Checking Sq28.Directions 45.55
+Checking Sq28.Contacts 49.05
+Checking Sq28.ContactData 51.85
+Checking Sq28.Coeff 57.24
+Checking Sq28.Combination 59.88
+Checking Sq28.Dual 62.36
+Checking Sq28.DualData 64.87
+Checking Sq28.Minimum 207.18
+Checking Sq28.Rigidity 209.46
+Checking Sq28.Global.Direction 211.3
+Checking Sq28.Global.Sweep 214.03
+Checking Sq28.Global.Rack 215.87
+Checking Sq28.Global.Framing 217.28
+Checking Sq28.Global.Blocks 220.35
+Checking Sq28.Global.Return 650.56
+Checking Sq28.Global.Assignment 653.3
+Checking Sq28.Global.Blend 655.84
+Checking Sq28.Integer 658.78
+Checking Sq28.Discrete 659.26
+Checking Sq28.DiscreteData 660.8
+Checking Sq28.Global.Angles 662.88
+Checking Sq28.Global.Spin 680.98
+Checking Sq28.Global.Rays 683.35
+Checking Sq28.Global.Support 685.88
+Checking Sq28.Global.Width 688.33
+Checking Sq28.DiscreteCases 690.7
+Checking Sq28.Global.Census 698.1
+Checking Sq28.Global.AllMasks 700.34
+Checking Sq28.Global.Canonical 1096.36
+Checking Sq28.Global.Mirror 1098.41
+Checking Sq28.Global.Initial 1101.36
+Checking Sq28.Global.Owned 1103.87
+Checking Sq28.Global.Nearest 1106.18
+Checking Sq28.Global.Pairs 1108.3
+Checking Sq28.Global.Configuration 1110.63
+Checking Sq28.Global.Realize 1112.6
+Checking Sq28.Global.Capture 1114.64
+Checking Sq28.Global.Targets 1116.89
+Checking Sq28.Global.Rotation 1119.54
+Checking Sq28.Global.Reduction 1122.5
+Checking Sq28.Fixed 1124.34
+Checking Sq28.Arithmetic 1124.77
+Checking Sq28.Interpolate 1126.45
+Checking Sq28.Wide 1128.29
+Checking Sq28.Clip 1130.28
+Checking Sq28.Cyclic 1130.66
+Checking Sq28.Ratios 1132.45
+Checking Sq28.Enclosure 1134.26
+Checking Sq28.Rounding 1136.03
+Checking Sq28.ClipSound 1138.43
+Checking Sq28.Cap 1140.21
+Checking Sq28.Propagate 1140.56
+Checking Sq28.Search 1141.09
+Checking Sq28.Batch 1141.51
+Checking Sq28.Bounds 1142.81
+Checking Sq28.Prune 1144.57
+Checking Sq28.Lines 1146.39
+Checking Sq28.StaticSound 1147.87
+Checking Sq28.TileSound 1149.5
+Checking Sq28.Barrier 1150.95
+Checking Sq28.PropagateSound 1152.57
+Checking Sq28.SearchSound 1154.13
+Checking Sq28.Routes 1155.8
+Checking Sq28.BatchSound 1157.3
+Checking Sq28.Checklist 1158.97
+Checking Sq28.Certification 1160.37
+Checking Sq28.Original 1162.28
+Checking Sq28.Exact 1166.37
+Checking Sq28.Global.Owners 1168.35
+Checking Sq28.Global.Uniqueness 1170.35
+Checking Sq28.Stability 1172.39
+Checking Sq28.Tilt 1176.36
+Checking Sq28.Count 1181.23
+Checking Sq28.Proofs 1184.41
 'Sq28.Discrete.dominant_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sq28.Discrete.interpolate_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sq28.Discrete.cloud_support' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -166,144 +166,144 @@ Testing Global.lean
 'Sq28.Global.recover_all' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Sq28.Global.global_of_results' depends on axioms: [propext, Classical.choice, Quot.sound]
 Testing Original.lean
-Checking Sq28.ReplayBridge 4268.58
+Checking Sq28.ReplayBridge 1196.64
 'Sq28.Discrete.passedBridge' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBridge._native.decide.ax_1_1]
-Checking Sq28.ReplayBand00 4284.81
+Checking Sq28.ReplayBand00 1211.51
 'Sq28.Discrete.passedBand00' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand00._native.decide.ax_1_1]
-Checking Sq28.ReplayBand01 5312.25
+Checking Sq28.ReplayBand01 2832.06
 'Sq28.Discrete.passedBand01' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand01._native.decide.ax_1_1]
-Checking Sq28.ReplayBand02 6336.29
+Checking Sq28.ReplayBand02 4960.07
 'Sq28.Discrete.passedBand02' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand02._native.decide.ax_1_1]
-Checking Sq28.ReplayBand03 7293.51
+Checking Sq28.ReplayBand03 6653.69
 'Sq28.Discrete.passedBand03' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand03._native.decide.ax_1_1]
-Checking Sq28.ReplayBand04 8497.48
+Checking Sq28.ReplayBand04 9098.36
 'Sq28.Discrete.passedBand04' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand04._native.decide.ax_1_1]
-Checking Sq28.ReplayBand05 9541.16
+Checking Sq28.ReplayBand05 11252.12
 'Sq28.Discrete.passedBand05' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand05._native.decide.ax_1_1]
-Checking Sq28.ReplayBand06 10552.01
+Checking Sq28.ReplayBand06 13076.21
 'Sq28.Discrete.passedBand06' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand06._native.decide.ax_1_1]
-Checking Sq28.ReplayBand07 11453.54
+Checking Sq28.ReplayBand07 14443.39
 'Sq28.Discrete.passedBand07' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand07._native.decide.ax_1_1]
-Checking Sq28.ReplayBand08 12488.41
+Checking Sq28.ReplayBand08 16239.23
 'Sq28.Discrete.passedBand08' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand08._native.decide.ax_1_1]
-Checking Sq28.ReplayBand09 13544.95
+Checking Sq28.ReplayBand09 18090.1
 'Sq28.Discrete.passedBand09' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand09._native.decide.ax_1_1]
-Checking Sq28.ReplayBand10 14538.36
+Checking Sq28.ReplayBand10 19848.44
 'Sq28.Discrete.passedBand10' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand10._native.decide.ax_1_1]
-Checking Sq28.ReplayBand11 15458.87
+Checking Sq28.ReplayBand11 21486.99
 'Sq28.Discrete.passedBand11' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand11._native.decide.ax_1_1]
-Checking Sq28.ReplayBand12 16091.09
+Checking Sq28.ReplayBand12 22592.93
 'Sq28.Discrete.passedBand12' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand12._native.decide.ax_1_1]
-Checking Sq28.ReplayBand13 17160.14
+Checking Sq28.ReplayBand13 24402.31
 'Sq28.Discrete.passedBand13' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand13._native.decide.ax_1_1]
-Checking Sq28.ReplayBand14 18046.3
+Checking Sq28.ReplayBand14 25838.92
 'Sq28.Discrete.passedBand14' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand14._native.decide.ax_1_1]
-Checking Sq28.ReplayBand15 19084.61
+Checking Sq28.ReplayBand15 27495.44
 'Sq28.Discrete.passedBand15' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand15._native.decide.ax_1_1]
-Checking Sq28.ReplayBand16 19747.7
+Checking Sq28.ReplayBand16 28598.8
 'Sq28.Discrete.passedBand16' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand16._native.decide.ax_1_1]
-Checking Sq28.ReplayBand17 20158.32
+Checking Sq28.ReplayBand17 29287.16
 'Sq28.Discrete.passedBand17' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand17._native.decide.ax_1_1]
-Checking Sq28.ReplayBand18 20822.48
+Checking Sq28.ReplayBand18 30389.22
 'Sq28.Discrete.passedBand18' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand18._native.decide.ax_1_1]
-Checking Sq28.ReplayBand19 21503.14
+Checking Sq28.ReplayBand19 31511.37
 'Sq28.Discrete.passedBand19' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand19._native.decide.ax_1_1]
-Checking Sq28.ReplayBand20 21991.11
+Checking Sq28.ReplayBand20 32358.67
 'Sq28.Discrete.passedBand20' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedBand20._native.decide.ax_1_1]
-Checking Sq28.ReplayFocus 22718.73
+Checking Sq28.ReplayFocus 33533.96
 'Sq28.Discrete.passedFocus' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedFocus._native.decide.ax_1_1]
-Checking Sq28.ReplayMedium 24784.87
+Checking Sq28.ReplayMedium 36760.31
 'Sq28.Discrete.passedMedium' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedMedium._native.decide.ax_1_1]
-Checking Sq28.ReplayFine 25289.24
+Checking Sq28.ReplayFine 37473.7
 'Sq28.Discrete.passedFine' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedFine._native.decide.ax_1_1]
-Checking Sq28.ReplayMixed 26680.12
+Checking Sq28.ReplayMixed 39744.63
 'Sq28.Discrete.passedMixed' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedMixed._native.decide.ax_1_1]
-Checking Sq28.ReplayExtra 27605.41
+Checking Sq28.ReplayExtra 41346.48
 'Sq28.Discrete.passedExtra' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
  Sq28.Discrete.passedExtra._native.decide.ax_1_1]
-Checking Sq28.Results 29844.19
-Checking Sq28.Solution 29845.9
-Checking Sq28 29850.86
+Checking Sq28.Results 44119.27
+Checking Sq28.Solution 44119.95
+Checking Sq28 44121.12
 'Sq28.Discrete.case_checks' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
@@ -919,4 +919,4 @@ replaying Sq28.TileSound
 replaying Sq28.Tilt
 replaying Sq28.Upper
 replaying Sq28.Wide
-PASS. full rebuild of 116 modules. Replayed 114 modules. Native evaluations 27 elapsed 30753.18 seconds.
+PASS. full rebuild of 116 modules. Replayed 114 modules. Native evaluations 27 elapsed 44869.34 seconds.
