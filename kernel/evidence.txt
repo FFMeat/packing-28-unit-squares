@@ -1,0 +1,107 @@
+Selected output from the clean rebuild completed on 29 December 2026.
+The build used six workers. The timing covers the driver through replay.
+The audit and the strict control were run separately after the build.
+
+Build and replay
+----------------
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Same minimum criterion as v1.1 d72ee11f7fb1c5bd8744e0b223e9fae941ab2b5f93c0a09663987f8672f836b7
+Reused 0
+9786 built and replayed CoreGoal159
+9787 built and replayed CheckKernel28
+9788 built and replayed PlainStatement
+PASS. kernel minimum. 9786 proof modules and 2 clients built and replayed.
+Exit 0
+elapsed_seconds 75053.40
+user_seconds 405446.03
+system_seconds 18258.84
+max_process_rss_KiB 32404788
+
+Post-build audit
+----------------
+Verified 27 compressed parts 10443929558 bytes
+Run count 1 last mode fresh last reuse 0
+Same minimum criterion as v1.1 d72ee11f7fb1c5bd8744e0b223e9fae941ab2b5f93c0a09663987f8672f836b7
+Verified inputs 9786 6e95d106f31a8882c7a3474ad9dc320f33de9bbfb9eaa7c3e2bebc9a4173d75a
+Verified 9788 build logs, replay logs and receipts, 178504 axiom reports
+Endpoint 73ec8606466da87c9a28faf1a2ac714400cc28ce22ad7d44e6cf4f57a1f3735e
+replaying CoreGoal159
+'Sq28.squares_in_squares_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CheckKernel28
+'Sq28.squares_in_squares_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel28.Consumer.fromPublicStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PlainStatement
+'Independent28.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS rehearsal audit fresh
+
+Threshold check using the rebuilt theorem
+-----------------------------------------
+Allowed exit 0 source 62a9c40dc93c66d02f4a8db94383b40fac5e239aa0d1a6e703049af82128486f
+Strict exit 1 source e4c0a27a7664bf08632a1a133c6bf3e8aee42cd033b3304a74ca7d96c84bc137
+Strict.lean:20:2: error: Type mismatch
+  Sq28.squares_in_squares_28
+PASS original threshold accepted and strict threshold rejected
+
+Selected lines from incremental verification on 28 December 2026.
+Timing rows list user seconds, system seconds, elapsed seconds, peak RSS
+in KiB and exit status. They describe the original runs. The graph and
+endpoint values are SHA-256 identifiers. See VERIFICATION.md for scope.
+
+Input graph and totals for the theorem alone
+--------------------------------------------
+target only 9786 modules 6e95d106f31a8882c7a3474ad9dc320f33de9bbfb9eaa7c3e2bebc9a4173d75a
+endpoint 73ec8606466da87c9a28faf1a2ac714400cc28ce22ad7d44e6cf4f57a1f3735e
+buildSeconds 453531.30
+checkSeconds 361718.67
+payloadReferences 4484226
+reports 178501
+sourceBytes 989270914
+buildRSSKiB 3951600
+checkRSSKiB 31285148
+
+Final theorem and named replay
+------------------------------
+'Sq28.squares_in_squares_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreGoal159
+CoreGoal159.build 2.52 0.69 3.49 2001516 0
+CoreGoal159.check 13.94 7.63 23.05 31285148 0
+
+Direct assignment in a separate import
+--------------------------------------
+client SHA-256 8498b241a67b79d0163c03b4b57cdcd3be82bf3e03af38149e94050f67c03c20
+CheckKernel28.build 1.31 3.91 10.61 1698244 0
+'Sq28.squares_in_squares_28' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kernel28.Consumer.fromPublicStatement' depends on axioms: [propext, Classical.choice, Quot.sound]
+CheckKernel28.check 23.39 78.58 139.78 28995676 0
+replaying CheckKernel28
+
+Least element and infimum in a separate import
+----------------------------------------------
+client SHA-256 b38aff5c59024f9a73de43d1a5742cd3fa5f76216fbc9ba563d8306dd740994c
+PlainStatement.build 15.32 23.82 50.47 31323144 0
+'Independent28.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+PlainStatement.check 16.12 8.12 25.71 31485048 0
+replaying PlainStatement
+
+Comparison of compiled theorem types
+------------------------------------
+export matches full theorem Sq28.squares_in_squares_28
+unrelated infimum alpha false structural false
+unconditional theorem alpha true structural true
+
+Fresh last two modules using checked dependencies
+-------------------------------------------------
+prepared cached dependencies 9785 fresh modules CoreGoal159 CheckKernel28
+Reused 9785
+PASS 9787 3fad5f8a18751a5cd87f5730b6c64fef695208b02364ab02d758e7e2d6a2e7ea
+replaying CoreGoal159
+replaying CheckKernel28
+
+Rebuilt object comparison
+-------------------------
+PASS 10 distinct pairs of regular files
+
+Changed threshold
+-----------------
+PASS strict inequality rejected
